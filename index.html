@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Shabbir Jethajiwala - AI &amp; Product Builder</title>
-<meta name="description" content="Sales and BD operator who closed AED 500K+ in brand deals, sourced 200+ leads via cold calling, and built an 80K audience from zero. Won the TETR Hackathon 2026. Now at TETR College of Business."/>
+<title>Shabbir Jethajiwala</title>
+<meta name="description" content="I build software and run small businesses. A Quran recitation checker, a mobile game in Unity and C#, and an AI interviewer that won the Tetr hackathon."/>
 <meta name="author" content="Shabbir Jethajiwala"/>
 <meta property="og:type" content="website"/>
-<meta property="og:title" content="Shabbir Jethajiwala - AI &amp; Product Builder"/>
-<meta property="og:description" content="200+ leads sourced via cold outreach, AED 500K+ in closed brand deals, and an 80K audience built from zero. Sales, BD, and content growth &mdash; all before finishing A Levels."/>
+<meta property="og:title" content="Shabbir Jethajiwala"/>
+<meta property="og:description" content="I build software and run small businesses. A Quran recitation checker, a mobile game in Unity and C#, and an AI interviewer that won the Tetr hackathon."/>
 <meta name="theme-color" content="#c8622a"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c8622a'/%3E%3Ctext x='50' y='50' font-family='Georgia,serif' font-size='52' font-weight='700' fill='%23fff8f0' text-anchor='middle' dominant-baseline='central'%3ESJ%3C/text%3E%3C/svg%3E"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -676,462 +676,278 @@ a:focus-visible, button:focus-visible {
   .story-block { grid-template-columns: 1fr; gap: 2rem; }
   .story-quote { position: static; font-size: 1.2rem; }
 }
+
+/* 2026-12 rebuild */
+:root { --accent: #047857; --muted: #526072; }
+.j-entry { grid-template-columns: 190px 1fr; }
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; padding: 2.8rem 0; border-top: 1px solid var(--border); }
+.feature img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--border); }
+.feature .project-desc, .j-body, .cap-card p, .cred-desc { font-size: 0.95rem; }
+.feature .project-desc + .project-desc { margin-top: -0.3rem; }
+.project-desc strong, .cap-card p strong { color: var(--black); font-weight: 600; }
+.project-desc { max-width: 65ch; }
+.cap-card:nth-last-child(-n+2) { border-bottom: none; }
+.tag { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-bottom: 0.4rem; }
+.cta-band h3 em { color: #6ee7b7; }
+.btn-light:hover { background: #6ee7b7; border-color: #6ee7b7; color: var(--black); }
+nav { background: rgba(255,255,255,0.9); }
+section { scroll-margin-top: 58px; }
+@media (max-width: 900px) {
+  .j-entry, .feature { grid-template-columns: 1fr; }
+  .feature { gap: 1.4rem; padding: 2rem 0; }
+  section { scroll-margin-top: 100px; }
+}
 </style>
 </head>
 <body>
 
-<a href="#journey" class="skip-link">Skip to content</a>
+<a href="#projects" class="skip-link">Skip to content</a>
 
-<div class="opportunity-banner">
-  <div class="opp-inner">
-    <span class="opp-dot"></span>
-    <span class="opp-text"><strong>Open to Sales and Content Creation Intern roles.</strong> 200+ leads sourced, AED 500K+ in closed brand deals, cold-calling reps across real estate, healthcare &amp; hospitality.</span>
-    <a href="#contact" class="opp-link">Get in touch &rarr;</a>
-  </div>
-</div>
-
-<nav>
+<nav aria-label="Main">
   <a href="#hero" class="nav-logo">SJ.</a>
   <ul class="nav-links">
-    <li><a href="#journey">Journey</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#journey">Journey</a></li>
     <li><a href="#credentials">Credentials</a></li>
     <li><a href="#story">Story</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="Resume.pdf" download="Shabbir_Jethajiwala_CV.pdf" class="nav-cv">Download CV</a>
+  <a href="Shabbir_Jethajiwala_CV.pdf" download class="nav-cv">Download CV</a>
 </nav>
 
-<div class="wrap">
+<main class="wrap">
   <section id="hero">
     <div class="hero-grid">
       <div class="hero-left">
-        <p class="hero-tag">Sales &amp; BD &nbsp;&bull;&nbsp; Founder &nbsp;&bull;&nbsp; Content Growth</p>
-        <h1 class="hero-name">
-          Shabbir
-          <span class="last">Jethajiwala.</span>
-        </h1>
-        <p class="hero-sub">
-          Closed AED 500K+ in brand deals, sourced 200+ sales leads across real estate, healthcare &amp; hospitality, and built an 80K audience from zero &mdash; all before finishing A Levels.
-        </p>
+        <h1 class="hero-name">Shabbir <span class="last">Jethajiwala.</span></h1>
+        <p class="hero-sub">I built a page that listens to you recite the Quran and beeps when you slip, a mobile game with its own analytics, and an AI interviewer that won our college hackathon. Now I want to learn how the models inside them work.</p>
         <ul class="hero-meta">
           <li>Sharjah, UAE</li>
-          <li>TETR College of Business, 2026 to 2030</li>
-          <li>Open to Content Creation & Growth roles</li>
+          <li>Tetr College of Business, 2026 to 2030</li>
         </ul>
         <div class="hero-btns">
-          <a href="#journey" class="btn-anim"><span class="txt-wrap"><span class="txt">View Work</span></span></a>
-          <a href="#contact" class="btn-anim ghost"><span class="txt-wrap"><span class="txt">Get in Touch</span></span></a>
+          <a href="#projects" class="btn-anim"><span class="txt-wrap"><span class="txt">See my projects</span></span></a>
+          <a href="#contact" class="btn-anim ghost"><span class="txt-wrap"><span class="txt">Get in touch</span></span></a>
         </div>
-        <a href="https://play.google.com/apps/testing/com.shabbir.trustissues" target="_blank" rel="noopener" class="hero-ship">
-          <img src="https://shabbir-nuruddin.github.io/rashidadiaries/farida.jpg" style="object-fit: cover; border-radius: 20px;" width="144" height="144" alt="@TheRashidaDiaries" decoding="async"/>
-          <span class="hero-ship-txt">
-            <span class="hero-ship-kicker">Live Media Kit</span>
-            <span class="hero-ship-name">@TheRashidaDiaries</span>
-            <span class="hero-ship-sub">9.6M+ views, 80K followers. Global brand partners.</span>
-          </span>
-          <span class="hero-ship-arrow" aria-hidden="true">&rarr;</span>
-        </a>
       </div>
-      
-      
       <div class="hero-photo">
-        <picture>
-          
-          <img src="./assets/portrait.jpg" width="800" height="1200" alt="Shabbir Jethajiwala" decoding="async" fetchpriority="high"/>
-        </picture>
-      </div>
-    </div>
-  </div>
-
-  <div class="stats-band fade-up">
-      <div class="stat-cell">
-        <span class="stat-num">200+</span>
-        <span class="stat-label">Leads sourced via cold outreach</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-num">80K+</span>
-        <span class="stat-label">Audience built from zero</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-num">500K+</span>
-        <span class="stat-label">AED revenue generated</span>
-      </div>
-      <div class="stat-cell">
-        <span class="stat-num">6.3M</span>
-        <span class="stat-label">Peak reel views</span>
-      </div>
-    </div>
-  </section>
-</div>
-
-<div class="brands-section">
-  <p class="brands-label">Previously collaborated with</p>
-  <div class="brands-track">
-    <span class="brand-tag">HONOR</span>
-    <span class="brand-tag">Pampers</span>
-    <span class="brand-tag">GetYourGuide</span>
-    <span class="brand-tag">HONOR</span>
-    <span class="brand-tag">Pampers</span>
-    <span class="brand-tag">GetYourGuide</span>
-    <span class="brand-tag">Burj Khalifa</span>
-    <span class="brand-tag">Burj Al Arab</span>
-    <span class="brand-tag">Atlantis The Palm</span>
-    <span class="brand-tag">Ain Dubai</span>
-    <span class="brand-tag">Danube Properties</span>
-    <span class="brand-tag">Trendyol</span>
-    <span class="brand-tag">Amazon Affiliate</span>
-    <span class="brand-tag">Temu</span>
-    <span class="brand-tag">Alist</span>
-    <span class="brand-tag">Dubai Aquarium</span>
-    <span class="brand-tag">Global Village</span>
-    <span class="brand-tag">IMG Worlds</span>
-    <span class="brand-tag">Burj Khalifa</span>
-    <span class="brand-tag">Burj Al Arab</span>
-    <span class="brand-tag">Atlantis The Palm</span>
-    <span class="brand-tag">Ain Dubai</span>
-    <span class="brand-tag">Danube Properties</span>
-    <span class="brand-tag">Trendyol</span>
-    <span class="brand-tag">Amazon Affiliate</span>
-    <span class="brand-tag">Temu</span>
-    <span class="brand-tag">Alist</span>
-    <span class="brand-tag">Dubai Aquarium</span>
-    <span class="brand-tag">Global Village</span>
-    <span class="brand-tag">IMG Worlds</span>
-  </div>
-</div>
-
-<div class="wrap">
-
-  <section id="journey">
-    <p class="sec-label">The Journey</p>
-    <h2 class="sec-title">Where I have built,<br><em>learned and shipped.</em></h2>
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>May 2026 &ndash; Present</strong>
-        Dubai, UAE
-        <span class="j-now">Now</span>
-      </div>
-      <div class="j-icon">🎙️</div>
-      <div>
-        <div class="j-role">Cofounder</div>
-        <div class="j-company">Charlie &nbsp;·&nbsp; AI Recruitment Platform</div>
-        <p class="j-body">Led the concept direction, marketing strategy, and go to market execution for <strong>Charlie</strong>, an AI powered first round interview platform built in 48 hours at the TETR College of Business Hackathon 2026, which we <strong>won</strong>. Received <strong>1,200+ votes in two days</strong> with zero paid promotion, placing us among the top competing teams. The platform conducts structured voice interviews 24/7, scores candidates across five dimensions, and delivers instant recruiter reports. Already operating with <strong>3 pilot organisations</strong> including Mechispike and Dhara NGO, with active interest from a senior engineer at Daimler Trucks. Priced at $3 per interview at 80% gross margin. Backed by <strong>$500 in seed funding from TETR's Innovation Fund</strong>.</p>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>2026 to Present</strong>
-        UAE and UK
-      </div>
-      <div class="j-icon">📚</div>
-      <div>
-        <div class="j-role">Founder and Builder</div>
-        <div class="j-company">MakeMeRevise.com &nbsp;·&nbsp; EdTech Platform</div>
-        <p class="j-body">Actively building an <strong>AI powered A Level revision platform</strong> that goes beyond static resources. Generates personalised science based revision roadmaps around each student's exam date using spaced repetition, Pomodoro, and interleaving. Features in development include AI chat assistant with photo upload, mock exams with examiner style feedback, and flashcard tools. Secured <strong>$750 in funding from TETR's Innovation Fund</strong> to build and launch the platform. Managing the full product lifecycle independently from concept through to paywall integration.</p>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>Jul 2026 &ndash; Aug 2026</strong>
-        Remote
-      </div>
-      <div class="j-icon">📞</div>
-      <div>
-        <div class="j-role">Business Development Intern</div>
-        <div class="j-company">GoVivace &nbsp;&middot;&nbsp; AI Voice Agent Product</div>
-        <p class="j-body">Sourced <strong>200+ leads</strong> across real estate, healthcare and hospitality verticals using Apollo and LinkedIn outreach for GoVivace's AI voice agent product. Pulled contact numbers from Apollo and cold called prospects directly, working leads from first contact through to signed contracts. Built and managed a live outreach pipeline end to end without supervision.</p>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>2026 to Present</strong>
-        Remote
-        <span class="j-now">Now</span>
-      </div>
-      <div class="j-icon">📈</div>
-      <div>
-        <div class="j-role">TikTok Manager and Growth Lead</div>
-        <div class="j-company">Ankett Kedia &nbsp;·&nbsp; 20 Year B2B Sales Leader and INSEAD MBA Admissions Committee Member</div>
-        <p class="j-body">Manage end-to-end TikTok strategy, editing, and publishing for long-form educational business content (sales, leadership, psychology). Run a strict DIT & handoff workflow - editing 1.5 to 2-minute dialogue-heavy videos and dropping them on tight schedules with zero missed drops. Scaled the account to <strong>149K+ weekly views</strong> and <strong>18K+ total likes</strong>. Engineered highly shareable formats that generate <strong>1,300+ shares per week</strong>. Every post runs as a hypothesis: hook, pacing, and on-screen text tested against the previous week's data, ensuring maximum retention for long-form intellectual content.</p>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>Oct 2025 to Mar 2026</strong>
-        UAE
-      </div>
-      <div class="j-icon">🏗️</div>
-      <div>
-        <div class="j-role">Venture Building Fellow</div>
-        <div class="j-company">Gurukul Innovation Lab &nbsp;·&nbsp; National Startup Fellowship</div>
-        <p class="j-body">Completed a <strong>six month structured fellowship</strong> covering ideation, validation, market research, and early-stage product thinking. Explored problem identification and go to market frameworks. A foundational introduction to how startups are built from scratch.</p>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>2020 to Present</strong>
-        UAE and India
-      </div>
-      <div class="j-icon">📲</div>
-      <div>
-        <div class="j-role">Cofounded and Led Influencer Marketing</div>
-        <div class="j-company">@TheRashidaDiaries &nbsp;·&nbsp; Lifestyle and Culture Platform</div>
-        <p class="j-body">I am the operational engine behind @TheRashidaDiaries. I scaled the platform to <strong>80,000+ followers</strong> and generated <strong>AED 500,000+</strong> in revenue. This wasn't luck - it was pure nerve. I cold-pitched, negotiated, and closed deals with giants like Burj Khalifa and Burj Al Arab. I own the on-ground execution: location scouting, approaching strangers for on-camera consent, holding the frame, and producing <strong>iPhone-first vertical content</strong> that actually retains attention. My peak reel hit <strong>6.3M views</strong> with zero ad spend. I know how to get a 'yes' when everyone else gets a 'no.'</p>
-        <a href="https://shabbir-nuruddin.github.io/rashidadiaries/" target="_blank" rel="noopener" class="btn-outline-light" style="margin-top: 1rem; display: inline-block;">View Media Kit & Case Study &rarr;</a>
-      </div>
-    </div>
-
-    <div class="j-entry fade-up">
-      <div class="j-meta">
-        <strong>Aug 2025</strong>
-        New Delhi, India
-      </div>
-      <div class="j-icon">🏥</div>
-      <div>
-        <div class="j-role">Operations Intern</div>
-        <div class="j-company">Aakash Healthcare Super Speciality Hospital</div>
-        <p class="j-body">Rotated through Gastroenterology, ENT, Internal Medicine, and Orthopaedics. Embedded in HR, Call Centre, Media and Communications, and a 3D Printing lab. Participated in 5+ live OT surgeries. Analysed business support functions and identified operational optimisation strategies across a large, complex organisation.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="capabilities">
-    <p class="sec-label">What I Bring</p>
-    <h2 class="sec-title">Skills that<br><em>actually ship things.</em></h2>
-    <div class="cap-grid fade-up">
-      <div class="cap-card">
-        <h3>AI Product Building</h3>
-        <p>Shipped an AI interview platform in 48 hours at the TETR Hackathon 2026, which we <strong>won</strong> with the highest vote count across 26+ teams. Building MakeMeRevise end to end: AI chat assistant with photo upload, mock exams with automated examiner-style marking, AI notes, flashcards, and a dynamically generated revision roadmap. Also shipped a full mobile game solo in Unity and C#, with real-time multiplayer and its own telemetry backend. I scope, prototype, and ship myself without waiting on an engineering team.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Data, Experimentation and Behavioural Analytics</h3>
-        <p>Ran performance analysis across <strong>200+ posts</strong> to identify which formats produce outlier outcomes, then rebuilt the content strategy around them. Engineered a deliberate three-video breakout that produced 62,700+ views in 72 hours. Built a full player analytics pipeline for my own game, from the Unity event client through to a Postgres backed dashboard, to measure deaths by cause, time per level, and player drop-off. Comfortable with segmentation, engagement and retention metrics, cohort behaviour, and A/B style iteration. Proficient in Excel, Power BI, and Microsoft Access.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Monetisation and Commercial Partnerships</h3>
-        <p>Co-founded @TheRashidaDiaries, the platform behind <strong>AED 500K+</strong> in brand collaborations with 50+ UAE brands including Burj Khalifa, Burj Al Arab, and Atlantis. Ran prospecting, outreach, negotiation, and delivery. Also priced and modelled Charlie at $3 per interview at 80% gross margin. I think about revenue mechanics, not just growth vanity metrics.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Audience Growth and Retention</h3>
-        <p>Grew @TheRashidaDiaries from zero to 80K followers and 9.6M+ views and a peak of 6.3M, all with zero paid promotion. Grew a second account to 149K+ weekly views. Five years of learning what makes an audience come back, share, and buy, which is the same problem as player engagement and retention.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Startup and Venture Building</h3>
-        <p>Completed a six month venture building fellowship at Gurukul Innovation Lab covering ideation, validation, market research, and early-stage product frameworks. Raised $1,250 in total across two products from TETR's Innovation Fund. Currently at TETR College of Business, where the curriculum is building real businesses rather than sitting lectures. Still early in the journey and building fast.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Sales &amp; Business Development</h3>
-        <p>Sourced <strong>200+ leads</strong> across real estate, healthcare and hospitality for GoVivace&rsquo;s AI voice agent using Apollo and LinkedIn outreach. Cold called prospects directly and worked pipelines from first contact to signed contract. Independently closed <strong>AED 500K+</strong> in brand deals for @TheRashidaDiaries &mdash; prospecting, pitching, negotiating, and delivering. Comfortable running the full revenue cycle without hand-holding.</p>
-      </div>
-      <div class="cap-card">
-        <h3>Cross-Cultural Commercial Range</h3>
-        <p>Active in brand partnerships across Dubai, Sharjah, RAK, and India. Building businesses across 7 countries at TETR: Dubai, US, UK, India, Ghana, Argentina, and China. Comfortable operating in different cultural contexts and adapting how I communicate to the room, which matters when you are dealing with brands, founders, and users across very different markets.</p>
+        <img src="./assets/portrait.jpg" width="800" height="1200" alt="Shabbir Jethajiwala" decoding="async" fetchpriority="high"/>
       </div>
     </div>
   </section>
 
   <section id="projects">
-    <p class="sec-label">Shipped, Building, Testing</p>
-    <h2 class="sec-title">Work with<br><em>numbers attached.</em></h2>
+    <h2 class="sec-title">Things I have <em>built.</em></h2>
 
-    <div class="project-card fade-up">
-      <div class="project-badges">
-        <span class="project-badge building">Closed Testing</span>
-        <span class="project-badge">Google Play</span>
-        <span class="project-badge">Solo Build</span>
+    <article class="feature">
+      <div>
+        <p class="tag">Live, December 2026</p>
+        <h3 class="project-name">Hifz Check</h3>
+        <p class="project-desc">You recite the Quran from memory. It follows you word by word and beeps at a mistake. I am a hafiz, so I set the rules for what counts as one. AI coding tools wrote most of the code.</p>
+        <p class="project-desc"><strong>The hard part.</strong> Speech recognisers guess what you meant. On 180 recordings labelled as wrong, the live version caught only 21 percent, because it kept writing down the right word.</p>
+        <p class="project-desc"><strong>What I tried next.</strong> A second version runs on my laptop with a speech model trained on Quran recitation. In a test with 840 planted mistakes it caught 773, with 92 false beeps on the same recordings. Making it beep less also makes it miss more.</p>
+        <a href="https://hifz-checker.vercel.app" class="btn-anim" target="_blank" rel="noopener"><span class="txt-wrap"><span class="txt">Try it in Chrome</span></span></a>
       </div>
-      <div class="project-name">Charlie</div>
-      <p class="project-desc">Charlie is an AI powered first round interview platform built in 48 hours at the TETR College of Business Hackathon 2026, which we <strong>won</strong>. Share a link, candidates interview instantly with Charlie's adaptive AI voice, and a scored report lands in the recruiter dashboard. No scheduling, no bias, same rigour at candidate 1 and candidate 1,000. Received 1,200+ votes in two days with zero paid promotion. Already operating with 3 pilot organisations including Mechispike and Dhara NGO, with active interest from a senior engineer at Daimler Trucks. Backed by $500 in seed funding from TETR's Innovation Fund.</p>
-      <div class="project-stats">
-        <div class="p-stat"><strong>Won</strong> TETR Hackathon 2026</div>
-        <div class="p-stat"><strong>1,200+</strong> votes across 26+ teams</div>
-        <div class="p-stat"><strong>3</strong> pilot organisations</div>
-        <div class="p-stat"><strong>$3</strong> per interview at 80% margin</div>
-      </div>
-      <a href="https://charlie-jcsu.onrender.com" target="_blank" rel="noopener" class="btn-anim"><span class="txt-wrap"><span class="txt">Visit Charlie</span></span></a>
-    </div>
+      <img src="./assets/hifz-check.jpg" width="1200" height="750" alt="Hifz Check showing a page of the Quran with the words hidden, and a microphone button" loading="lazy"/>
+    </article>
 
-    <div class="project-card fade-up">
-      <div class="project-badges">
-        <span class="project-badge building">In Development</span>
+    <article class="feature">
+      <div>
+        <p class="tag">On Google Play</p>
+        <h3 class="project-name">Trust Issues</h3>
+        <p class="project-desc">A platform game where the castle lies to you. I made it on my own in Unity and C#, with AI coding tools. It has 40 levels.</p>
+        <p class="project-desc"><strong>Live races.</strong> Each phone runs only its own player and sends its position to the others about 15 times a second. The room code generates the level, so everyone gets the same track.</p>
+        <p class="project-desc"><strong>Its own analytics.</strong> The game sends events to a Node.js server, which stores them in PostgreSQL. A dashboard shows deaths by cause, time per level and where players stop. Very few people have downloaded it so far.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.shabbir.trustissues" class="btn-anim" target="_blank" rel="noopener"><span class="txt-wrap"><span class="txt">See it on Google Play</span></span></a>
       </div>
-      <div class="project-name">MakeMeRevise.com</div>
-      <p class="project-desc">An AI powered revision platform being built for A Level students who need structure, not just resources. The core idea: a personalised, science based study roadmap dynamically built around each student's exam date, using spaced repetition, Pomodoro, and interleaving. Features in active development include AI chat assistant with photo upload, mock exams with examiner style feedback, AI notes, and flashcards. Backed by $750 from TETR's Innovation Fund, with paywall integration underway ahead of public launch.</p>
-      <div class="project-stats">
-        <div class="p-stat"><strong>$750</strong> TETR Innovation Fund</div>
-        <div class="p-stat"><strong>4</strong> AI features in development</div>
-        <div class="p-stat"><strong>Solo</strong> concept to paywall</div>
-      </div>
-      <a href="https://makemerevise.com" target="_blank" rel="noopener" class="btn-anim ghost"><span class="txt-wrap"><span class="txt">Preview Site</span></span></a>
-    </div>
+      <img src="./assets/trust-issues.jpg" width="1024" height="500" alt="Trust Issues title art, a dark castle under a red moon with the line Every floor is lying to you" loading="lazy"/>
+    </article>
 
-    <div class="project-card fade-up">
-      <div class="project-badges">
-        <span class="project-badge case">Growth Experiment</span>
-        <span class="project-badge live">Ongoing</span>
+    <article class="feature">
+      <div>
+        <p class="tag">Hackathon winner, 2026</p>
+        <h3 class="project-name">Charlie</h3>
+        <p class="project-desc">An AI interviewer for first round hiring. The candidate talks to an AI voice and the recruiter gets a scored report. Two friends and I built it in 48 hours with Claude and Codex. I led the concept and go to market.</p>
+        <p class="project-desc">It won the Tetr hackathon with over 1,200 votes, the most of at least 26 teams. Three organisations tried it, including Mechispike and Dhara NGO. It got 500 dollars from the Tetr Innovation Fund.</p>
       </div>
-      <div class="project-name">Zero to 149K - A Cold-Start Channel</div>
-      <p class="project-desc">A B2B sales leader with two decades of experience and no short-form presence. I took the account from a standing start and treated every post as a test rather than a publish: hook variant, format, and posting window measured against the previous week, then the winners scaled. The channel rapidly scaled to 149K+ weekly views, 18K+ likes, and 1.3K shares. The clearest result was a deliberate three-video sequence between 23 and 25 July that compounded into 62,700+ views in 72 hours, with one post alone reaching 35,000. 200+ shares carried it off-platform, which is where the actual audience growth came from.</p>
-      <div class="project-stats">
-        <div class="p-stat"><strong>149K+</strong> weekly views</div>
-        <div class="p-stat"><strong>62,700+</strong> views in a 72 hour window</div>
-        <div class="p-stat"><strong>18K+</strong> likes & <strong>1.3K</strong> shares</div>
-        <div class="p-stat"><strong>200+</strong> shares driving off-platform reach</div>
+      <div>
+        <p class="tag">Not launched yet</p>
+        <h3 class="project-name">MakeMeRevise</h3>
+        <p class="project-desc">A revision platform for A Level students. You enter your exam date and it plans your revision around it using spaced repetition. It has an AI chat that reads photos of questions, mock exams and flashcards.</p>
+        <p class="project-desc">I built it with Lovable and AI coding tools. It got 750 dollars from the Tetr Innovation Fund. I am still connecting payments.</p>
       </div>
+    </article>
+  </section>
 
-    <div class="project-card fade-up">
-      <div class="project-badges">
-        <span class="project-badge live">Completed</span>
-        <span class="project-badge">Sales</span>
-      </div>
-      <div class="project-name">GoVivace &mdash; B2B Cold Outreach Pipeline</div>
-      <p class="project-desc">As Business Development Intern at GoVivace (AI voice agents), built a 200+ lead pipeline across real estate, healthcare and hospitality from scratch. Used Apollo to pull targeted contact lists, then cold called every prospect directly &mdash; no warm introductions, no SDR hand-off. Worked leads from first call to signed contract. The whole pipeline was built and managed independently in under two months.</p>
-      <div class="project-stats">
-        <div class="p-stat"><strong>200+</strong> leads sourced</div>
-        <div class="p-stat"><strong>3</strong> verticals: real estate, healthcare, hospitality</div>
-        <div class="p-stat"><strong>Apollo &amp; LinkedIn</strong> outreach stack</div>
-        <div class="p-stat"><strong>Solo</strong> first-call to contract</div>
+  <section id="journey">
+    <h2 class="sec-title">Where I have <em>worked.</em></h2>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>October 2026 to present</strong>Remote</div>
+      <div>
+        <h3 class="j-role">Part time sales roles</h3>
+        <div class="j-company">Fluid Marketing, Right Advisors, DocFlow, Nothing But</div>
+        <p class="j-body">Sales for Fluid Marketing. For Right Advisors, I find employers in the Gulf who hire workers from India and contact them directly. I also contact UAE accounting firms about cleaning invoice data before the e-invoicing deadline. Referrals for Nothing But are paused.</p>
       </div>
     </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>2026 to present</strong>India</div>
+      <div>
+        <h3 class="j-role">Cofounder, technology and finance</h3>
+        <div class="j-company">Charcoal, clothing brand</div>
+        <p class="j-body">I set up the Shopify store and shipping, and I keep the accounts. We sold 7.4 lakh rupees across November and December 2026.</p>
+      </div>
+    </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>July 2026 to present</strong>Remote</div>
+      <div>
+        <h3 class="j-role">TikTok and YouTube manager</h3>
+        <div class="j-company">Ankit Kedia</div>
+        <p class="j-body">I run both channels for a B2B sales leader. His TikTok has had 2.9 million views since July, about 124,000 a week. I compare how posts did and use that to choose the next ones.</p>
+      </div>
+    </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>July to August 2026</strong>Remote</div>
+      <div>
+        <h3 class="j-role">Business development intern</h3>
+        <div class="j-company">GoVivace, AI voice agents</div>
+        <p class="j-body">I found over 200 leads in real estate, healthcare and hospitality, then cold called them. I passed the qualified ones to my manager, who closed.</p>
+      </div>
+    </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>October 2025 to March 2026</strong>UAE</div>
+      <div>
+        <h3 class="j-role">Venture building fellow</h3>
+        <div class="j-company">Gurukul Innovation Lab</div>
+        <p class="j-body">A six month startup fellowship covering market research and testing ideas.</p>
+      </div>
+    </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>August 2025</strong>New Delhi, India</div>
+      <div>
+        <h3 class="j-role">Operations intern</h3>
+        <div class="j-company">Aakash Healthcare Super Speciality Hospital</div>
+        <p class="j-body">I rotated through Gastroenterology, ENT, Internal Medicine and Orthopaedics, then worked with HR, the call centre, media and a 3D printing lab. I observed at least 5 live surgeries.</p>
+      </div>
+    </div>
+    <div class="j-entry fade-up">
+      <div class="j-meta"><strong>2020 to present</strong>UAE and India</div>
+      <div>
+        <h3 class="j-role">Cofounder, influencer marketing</h3>
+        <div class="j-company">The Rashida Diaries</div>
+        <p class="j-body">Our family lifestyle page, fronted by my mother, with 76,500 Instagram followers and 9.6 million views. I pitch brands and run the deals, worth over 500,000 AED so far. We have worked with Burj Khalifa, Burj Al Arab, Atlantis The Palm, Ain Dubai, Danube Properties and Trendyol. <a href="https://shabbir-nuruddin.github.io/rashidadiaries/" target="_blank" rel="noopener" class="contact-link">See the media kit</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities">
+    <h2 class="sec-title">What I can do, <em>and what I cannot yet.</em></h2>
+    <div class="cap-grid fade-up">
+      <div class="cap-card">
+        <h3 class="">Building software</h3>
+        <p class="">C# and Unity for the game. Node.js, PostgreSQL and JavaScript for its server. I also use HTML, CSS and Git.</p>
+      </div>
+      <div class="cap-card">
+        <h3 class="">Using AI tools</h3>
+        <p class="">I use Claude, ChatGPT, Gemini and Codex every day for writing, code, video and research. They wrote much of my code, and I say so on each project.</p>
+      </div>
+      <div class="cap-card">
+        <h3 class="">Selling</h3>
+        <p class="">I have cold called strangers, pitched brands and helped launch a clothing brand. I have used Excel, Power BI and Microsoft Access to keep track of it.</p>
+      </div>
+      <div class="cap-card">
+        <h3 class="">What I cannot do yet</h3>
+        <p class="">I cannot train a model or test one properly, and my maths is A Level maths. That is what I am working on next.</p>
+      </div>
     </div>
   </section>
 
   <section id="credentials">
-    <p class="sec-label">Recognition</p>
-    <h2 class="sec-title">Built on<br><em>discipline.</em></h2>
+    <h2 class="sec-title">Results and <em>awards.</em></h2>
     <div class="cred-grid fade-up">
       <div class="cred-cell">
-        <div class="cred-icon">📖</div>
-        <div class="cred-title">Youngest Hafiz in the GCC</div>
-        <div class="cred-desc">Memorised the full Quran at age 9 with a score of 97%. Personally acknowledged by H.H. the Ruler of Sharjah.</div>
+        <h3 class="cred-title">A Levels, June 2026</h3>
+        <p class="cred-desc">Mathematics A*, Biology A, Chemistry A. AS Levels in June 2025, A in all three. Scholars International Academy, Sharjah.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🎓</div>
-        <div class="cred-title">3 A Stars Predicted at A Level</div>
-        <div class="cred-desc">Chemistry, Mathematics, Biology at Scholars International Academy. IGCSE top performer with 6 A Stars in a cohort of 100+ students.</div>
+        <h3 class="cred-title">IGCSE, June 2024</h3>
+        <p class="cred-desc">Six A* and one A. MSB Private School, Dubai.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">👑</div>
-        <div class="cred-title">Deputy Head Boy</div>
-        <div class="cred-desc">Elected student leader representing a 500+ student school. Coordinated governance and events across multiple years.</div>
+        <h3 class="cred-title">Winner, Tetr Hackathon 2026</h3>
+        <p class="cred-desc">For Charlie. Over 1,200 votes, the most of at least 26 teams.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🏆</div>
-        <div class="cred-title">MUN Best Chair at DISSEC</div>
-        <div class="cred-desc">Highest distinction for presiding officer out of approximately 12 chairs. Participated in 3+ international conferences as delegate.</div>
+        <h3 class="cred-title">Hafiz at 9</h3>
+        <p class="cred-desc">Memorised the entire Quran by age 9 with a score of 97 percent, the youngest in the GCC at the time. Invited to recite for the Ruler of Sharjah.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🌱</div>
-        <div class="cred-title">Academic Excellence Award</div>
-        <div class="cred-desc">Recognised across multiple consecutive years in a batch of 100+ students at MSB Private School.</div>
+        <h3 class="cred-title">Mathematics competitions</h3>
+        <p class="cred-desc">Second place, Senior category, Online Interschool Mathematics Competition, Al Diyafah High School, 2022. Third position, MSB Mathletics, 2022.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🌍</div>
-        <div class="cred-title">TETR College of Business</div>
-        <div class="cred-desc">Building businesses hands on across 7 countries. Dubai, US, UK, India, Ghana, Argentina, and China. No lectures, only execution.</div>
+        <h3 class="cred-title">Speaking and leading</h3>
+        <p class="cred-desc">Deputy Head Boy in Grade 10. Best Chair, DISEC committee, Model United Nations. Host of the MSB Inter School English Elocution Competition, 2023.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🌊</div>
-        <div class="cred-title">Environmental Awareness Lead</div>
-        <div class="cred-desc">Led a mangrove conservation awareness campaign in the UAE, driving community participation in coastal restoration.</div>
+        <h3 class="cred-title">Other awards</h3>
+        <p class="cred-desc">First position, MSB Readers' Cup, 2022. School Topper Award, Al Kiraam Al Bararaah Competition, 2024. Certificate of Merit, TERI Green Olympiad, 2023.</p>
       </div>
       <div class="cred-cell">
-        <div class="cred-icon">🤲</div>
-        <div class="cred-title">Gaza Aid and Community Outreach</div>
-        <div class="cred-desc">Volunteered in a UAE community aid drive packaging food, clothing, and supplies for shipment to Gaza. Involved in multiple community outreach programmes across the UAE, and taught younger students to complete their Hifz.</div>
+        <h3 class="cred-title">IELTS Academic, December 2026</h3>
+        <p class="cred-desc">8.0 overall.</p>
       </div>
     </div>
   </section>
 
   <section id="story">
-    <p class="sec-label">What Drives Me</p>
-    <h2 class="sec-title">The more people,<br><em>the more confident.</em></h2>
-
+    <h2 class="sec-title">Page <em>by page.</em></h2>
     <div class="story-block fade-up">
-      <div class="story-quote">
-        "The more the people, the more confident I feel."
-      </div>
+      <blockquote class="story-quote">"The more the people, the more confident I feel."</blockquote>
       <div class="story-body">
-        <p>Someone asked me that when I was young. I was representing my school at an event, stepping on stage in front of a crowd, and they asked how I did it without getting nervous. I did not have to think. The answer came straight out: the more the people, the more confident I feel.</p>
-        <p>That answer has stayed with me. Not because it was impressive to say, but because it was genuinely true and I had no idea that was unusual. Large rooms do not shrink me. They focus me. I have been walking into those rooms ever since: school competitions, MUN conferences, standing in front of judges, speaking to rooms of people I have never met. Every single time, that same thing holds.</p>
-        <p>The other thing that shaped how I work has nothing to do with business. At nine years old I memorised 604 pages of the Quran and scored 97%. Nobody made it interesting for me. There was no shortcut and no reward waiting at the end of each session. It was just showing up, repeating, getting corrected, and showing up again. That kind of work taught me what sustained effort on a hard thing actually feels like, years before I ever thought about building anything.</p>
-        <p>Two things I know about myself because of those two experiences: I do not shrink under pressure. And I can do the unglamorous work for as long as it takes.</p>
+        <p>By the age of nine I had memorised the entire Quran. It is more than 600 pages. I scored 97 percent.</p>
+        <p>There was no trick to it. I repeated a page, got corrected and came back the next day. That is how I expect to learn the maths behind AI too.</p>
+        <p>The other thing I learned young is that crowds do not scare me. Someone once asked how I got on stage at a school event without being nervous. My answer is the line on this page, and it is still true.</p>
       </div>
     </div>
   </section>
 
   <section id="about">
-    <p class="sec-label">About</p>
-    <h2 class="sec-title">The person<br><em>behind it all.</em></h2>
+    <h2 class="sec-title">About <em>me.</em></h2>
     <div class="about-grid fade-up">
       <div class="about-text">
-        <p>Co-founded a family lifestyle platform that grew to 80K followers and generated AED 500K+ in brand collaborations. Involved in the marketing strategy and execution behind Charlie, built in 48 hours for the TETR Hackathon 2026. <strong>Won the hackathon</strong>, securing the highest vote count across 26+ competing teams with 1,200+ votes. Currently building MakeMeRevise from the ground up, an AI revision platform with chat, automated mock exam marking, and a personalised study roadmap. Completing A Levels with three A Stars predicted in Chemistry, Mathematics, and Biology while doing all of this.</p>
-        <p>Still early, and aware of what I do not know yet. But the working habits were built long before the businesses were: the discipline came from memorising the full Quran at nine, and it is still how I approach everything I pick up.</p>
-        <p>Always looking to be in rooms where I am the least experienced person. Always looking to learn from people who have done what I am trying to do. Open to being corrected, challenged, and pushed.</p>
+        <p>I am 19 and from Sharjah. I am in Term 1 at Tetr College of Business in Gurugram, where we start real businesses as part of the degree. Mine is Charcoal, a clothing brand.</p>
+        <p>I like building things and getting people to use them. AI tools have done a lot of the technical work for me so far. They got me a long way, and they also showed me what I do not understand. That is what I want to fix.</p>
       </div>
       <ul class="about-list">
         <li><span class="about-key">Based</span><span class="about-val">Sharjah, UAE</span></li>
-        <li><span class="about-key">Education</span><span class="about-val">A Levels · TETR 2026 to 2030</span></li>
-        <li><span class="about-key">Languages</span><span class="about-val">English · Hindi · Urdu · Gujarati</span></li>
-        <li><span class="about-key">Tools</span><span class="about-val">Unity · C# · Node.js · PostgreSQL · Claude · Power BI</span></li>
-        <li><span class="about-key">Learning</span><span class="about-val">AI Product · Recommendation Systems · Growth Experimentation</span></li>
-        <li><span class="about-key">Email</span><span class="about-val"><a href="mailto:Nuruddinshabbir3@gmail.com" style="color:var(--black);text-decoration:none;">Nuruddinshabbir3@gmail.com</a></span></li>
-        <li><span class="about-key">Phone</span><span class="about-val">+971 55 696 1826</span></li>
+        <li><span class="about-key">Education</span><span class="about-val">Tetr College of Business, 2026 to 2030</span></li>
+        <li><span class="about-key">Languages</span><span class="about-val">English, Hindi, Urdu, Gujarati</span></li>
+        <li><span class="about-key">Tools</span><span class="about-val">C#, Unity, JavaScript, Node.js, PostgreSQL, Git</span></li>
       </ul>
     </div>
   </section>
 
   <section id="contact">
-    <p class="sec-label">Contact</p>
-    <h2 class="sec-title">Let us build<br><em>together.</em></h2>
-    <div class="contact-row">
-      <div>
-        <div class="contact-name">Brand Collaborations</div>
-        <div class="contact-sub">Sponsored reels, venue reviews, story promotions across UAE and India</div>
-      </div>
-      <a href="mailto:Nuruddinshabbir3@gmail.com" class="contact-link">Nuruddinshabbir3@gmail.com</a>
-    </div>
-    <div class="contact-row">
-      <div>
-        <div class="contact-name">Work Opportunities</div>
-        <div class="contact-sub">Sales, BD &amp; growth internships, founder's office, AI &amp; product roles</div>
-      </div>
-      <a href="https://www.linkedin.com/in/shabbir-nuruddin" target="_blank" rel="noopener" class="contact-link">LinkedIn Profile</a>
-    </div>
-    <div class="contact-row">
-      <div>
-        <div class="contact-name">Startup and Content Discussions</div>
-        <div class="contact-sub">Always open to founders, investors, and builders</div>
-      </div>
-      <a href="https://www.instagram.com/therashidadiaries" target="_blank" rel="noopener" class="contact-link">@therashidadiaries</a>
-    </div>
-    <div class="cta-band fade-up">
-      <h3>Looking for a sales or BD hire with a <em>real track record?</em></h3>
+    <h2 class="sec-title">Get in <em>touch.</em></h2>
+    <div class="cta-band">
+      <h3>Ask me about any of the projects. I am happy to <em>show how they work.</em></h3>
       <div class="cta-btns">
-        <a href="mailto:Nuruddinshabbir3@gmail.com" class="btn-light">Get in Touch</a>
-        <a href="Resume.pdf" download="Shabbir_Jethajiwala_CV.pdf" class="btn-outline-light">Download CV</a>
+        <a href="mailto:nuruddinshabbir3@gmail.com" class="btn-light">Email me</a>
+        <a href="Shabbir_Jethajiwala_CV.pdf" download class="btn-outline-light">Download CV</a>
       </div>
     </div>
   </section>
-
-</div>
+</main>
 
 <footer>
-  <span>Shabbir Jethajiwala &nbsp;·&nbsp; Sharjah, UAE</span>
+  <span>nuruddinshabbir3@gmail.com, +971 55 696 1826</span>
   <span class="footer-socials">
     <a href="https://www.linkedin.com/in/shabbir-nuruddin" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://www.instagram.com/therashidadiaries" target="_blank" rel="noopener">Instagram</a>
     <a href="https://github.com/Shabbir-Nuruddin" target="_blank" rel="noopener">GitHub</a>
-    <a href="mailto:Nuruddinshabbir3@gmail.com">Email</a>
+    <a href="https://www.instagram.com/therashidadiaries" target="_blank" rel="noopener">Instagram</a>
   </span>
-  <span>Built with intention &nbsp;·&nbsp; 2026</span>
+  <span>Shabbir Jethajiwala, 2026</span>
 </footer>
 
 <script>
